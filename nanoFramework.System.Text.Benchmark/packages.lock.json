@@ -4,9 +4,9 @@
     ".NETnanoFramework,Version=v1.0": {
       "nanoFramework.Benchmark": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.25, 2.0.0-preview.25]",
-        "resolved": "2.0.0-preview.25",
-        "contentHash": "q+EldbLvFmZT5kypfNoOgty4IUUgYNe8wXQhlwFbrHLYUYN/OO6vUkHOkkhGHjyWi7gLkE1qVh+sXQaLcbBcnA=="
+        "requested": "[2.0.0-preview.26, 2.0.0-preview.26]",
+        "resolved": "2.0.0-preview.26",
+        "contentHash": "HEzq9y9Gqvr1vbJ0pLJFkAww+dJF8tpdhRu+7ZZHJciS/JznG9nLVuBMA55h8o87K8xDK++XlAjeIN529SdAow=="
       },
       "nanoFramework.CoreLibrary": {
         "type": "Direct",
@@ -16,15 +16,15 @@
       },
       "nanoFramework.Logging": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.59, 2.0.0-preview.59]",
-        "resolved": "2.0.0-preview.59",
-        "contentHash": "sNt8bjnRfopkyGMaccCZPytOQzj7H9C4bnMep3EqA3dUONU+CwOJVHx2cX7oV8oh0pmvZiijmcWma0sYWm2nkQ=="
+        "requested": "[2.0.0-preview.65, 2.0.0-preview.65]",
+        "resolved": "2.0.0-preview.65",
+        "contentHash": "A49BUrGuBrctursz0GM0zRVME5XV63Hw632tOV0YGE4Fs4qYYHPt6WYX75a4oKEl5UlcmHQcDktm+qcZzwbU6w=="
       },
       "nanoFramework.Runtime.Native": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.36, 2.0.0-preview.36]",
-        "resolved": "2.0.0-preview.36",
-        "contentHash": "/THAGhXafNFMO3oU2rAAp6UhXySw4jE+nRy77iDn0tnkGK31c7/tu47YaCNI9yfwlTZPKW2PNfs9AQtgrGAp+A=="
+        "requested": "[2.0.0-preview.37, 2.0.0-preview.37]",
+        "resolved": "2.0.0-preview.37",
+        "contentHash": "jG0pI2OXe5n4UG9Ewmz1wQibwAW2Kxr2T9u3MtxaZucEUdYnoFj2FVrGVb2MM2EsSHkLBQJuUZSHoAxPDjADTQ=="
       },
       "nanoFramework.System.Collections": {
         "type": "Direct",
@@ -40,9 +40,9 @@
       },
       "nanoFramework.System.Text": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.56, 2.0.0-preview.56]",
-        "resolved": "2.0.0-preview.56",
-        "contentHash": "mknqT4mvkpBOEMIqw36i1YVmcdUXqhumZVz+vM2Q2BpkoUoN2T2ObTWCY768k8rZ3ZgJ3EnTxDytdpDBBb7zcg=="
+        "requested": "[2.0.0-preview.58, 2.0.0-preview.58]",
+        "resolved": "2.0.0-preview.58",
+        "contentHash": "Vz1s2+S/7eDR0YKI3XA8ddHaxyy5wHTXkWC8mhjbwgS9agLVhC2cFaUajyMJFKEUhzPgSEVonTHjzn7LQ8Be6Q=="
       }
     }
   }
